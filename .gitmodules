@@ -1,0 +1,3 @@
+[submodule "chatbotapi"]
+	path = chatbotapi
+	url = git@github.com:MertKlg/ChatBotReact.git
